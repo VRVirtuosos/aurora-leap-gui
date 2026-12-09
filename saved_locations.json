@@ -504,5 +504,51 @@
     ],
     "camera_fov": 60.0,
     "notes": "Script created bookmark"
+  },
+  {
+    "id": "26ca95fa-5e56-4092-b7e4-a34483957d74",
+    "name": "MCP Test Sanctuary",
+    "region": "Unknown",
+    "created_at": "2026-11-04 07:29:05",
+    "avatar_pos": [
+      128.0,
+      128.0,
+      25.0
+    ],
+    "camera_pos": [
+      124.0,
+      128.0,
+      26.5
+    ],
+    "camera_target": [
+      128.0,
+      128.0,
+      26.0
+    ],
+    "camera_fov": 60.0,
+    "notes": "Automated MCP unit test bookmark"
+  },
+  {
+    "id": "54696f06-9ac0-424a-960f-047a8ab55984",
+    "name": "Automated Script View",
+    "region": "Welcome Island",
+    "created_at": "2026-11-04 07:29",
+    "avatar_pos": [
+      128.0,
+      128.0,
+      25.0
+    ],
+    "camera_pos": [
+      124.5,
+      128.0,
+      26.8
+    ],
+    "camera_target": [
+      128.0,
+      128.0,
+      26.2
+    ],
+    "camera_fov": 60.0,
+    "notes": "Script created bookmark"
   }
 ]
